@@ -4,7 +4,6 @@ Design RC and RLC circuits to observe how these two circuits behave as passive b
 - **Status:** Completed on December 09, 2026
 - **Course:** Physics II, St Paul College (Fall 2026)
 - **Project team:** M K and Manizha
-- **Professor:** Chelsea Tiffany
 
 ## Overview
 
