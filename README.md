@@ -1,4 +1,4 @@
-# RC & RLC - Passive Bandpass Filters
+# Project 01 - RC & RLC Passive Bandpass Filters
 Design RC and RLC circuits to observe how these two circuits behave as passive band-pass filters
 
 - **Status:** Completed on December 09, 2026
