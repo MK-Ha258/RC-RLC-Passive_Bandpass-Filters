@@ -5,6 +5,14 @@ Design RC and RLC circuits to observe how these two circuits behave as passive b
 - **Course:** Physics II, St Paul College (Fall 2026)
 - **Project team:** M K and Manizha
 
+## Question: "Why do we need a bandpass filter"
+
+Bandpass filter are created to pass only specific desired range of frequencies while rejecting everything outside that band, preventing interference and improving signal quality.
+
+1. Transmitter protection: they limit output bandwidth to the allocated frequency band, preventing stations from interfering with each other.
+2. Receiver selectivity: they allow desired signals through while blocking unwanted frequencies that could saturate or damage receivers, or create intermodulation distortion products.
+3. Noise reduction: by removing out-of-band noise, they optimize signal-to-noise ratio and sensitivity across applications like radio, medical devices (ECG/EEG), radar, audio systems, and wireless communications (4G/5G).
+
 ## Overview
 
 This Physics II project investigated how two passive band-pass filters respond to signals of different frequencies:
